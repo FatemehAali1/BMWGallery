@@ -1,0 +1,107 @@
+:root {
+    --primary-blue: #0066cc;
+    --dark-blue: #003366;
+    --background: #111827;
+    --text-white: #ffffff;
+}
+/* :root {
+    --bmw-blue: #1c69d4;
+    --bmw-dark: #000000;
+    --bmw-light: #ffffff;
+    --primary-blue: #0066B1;
+    --primary-dark: #262626;
+    --primary-light: #ffffff;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+   } */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: var(--background);
+    color: var(--text-white);
+    line-height: 1.6;
+    padding: 0;
+}
+
+/* کلاس container برای محدود کردن عرض و مرکز کردن محتوا */
+.container {
+    max-width: 1200px;
+    margin:60px auto;
+}
+
+/* گرید مقالات برای نمایش به صورت چند ستونه */
+.articles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* استایل کارت‌های مقالات، با افکت hover */
+.article-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+/* افکت hover برای کارت مقاله */
+.article-card:hover {
+    transform: translateY(-5px);
+}
+
+/* استایل تصویر در داخل کارت */
+.article-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* استایل محتویات داخل کارت مقاله */
+.article-content {
+    padding: 1.5rem;
+}
+
+/* استایل دسته‌بندی‌ها (برای هر مقاله) */
+.category {
+    display: inline-block;
+    background-color: var(--primary-blue);
+    color: var(--text-white);
+    padding: 0.25rem 0.75rem;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+}
+
+/* استایل عنوان مقاله */
+.article-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--text-white);
+}
+
+/* استایل متا داده‌های مقاله (مانند تاریخ و نویسنده) */
+.article-meta {
+    font-size: 0.875rem;
+    color: #9ca3af;
+}
+
+/* تنظیمات گرید برای صفحه‌هایی با عرض کمتر از 1024 پیکسل */
+@media (max-width: 1024px) {
+    .articles-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* تنظیمات گرید برای صفحه‌هایی با عرض کمتر از 640 پیکسل */
+@media (max-width: 640px) {
+    .articles-grid {
+        grid-template-columns: 1fr;
+    }
+}

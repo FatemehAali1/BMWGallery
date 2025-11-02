@@ -1,0 +1,124 @@
+@font-face {
+    font-family: 'IRANSans';
+    src: url('https://cdn.jsdelivr.net/gh/rastikerdar/iran-sans-font@master/dist/IRANSansWeb.woff2') format('woff2');
+}
+
+:root {
+    /* تعریف رنگ‌های متغیر */
+    --bmw-blue: #0066B1;
+    --bmw-light-blue: #1c69d4;
+    --bmw-dark: #262626;
+    --bmw-white: #ffffff;
+}
+
+* {
+    /* استایل برای همه عناصر */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'IRANSans', sans-serif;
+}
+
+.footer {
+    /* استایل برای فوتر */
+    background-color: var(--bmw-dark);
+    color: var(--bmw-white);
+    padding: 4rem 0 2rem 0;
+}
+
+.footer-container {
+    /* استایل برای محفظه داخلی فوتر */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.footer-logo {
+    /* استایل برای لوگو در فوتر */
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.footer-logo img {
+    /* استایل برای تصویر لوگو */
+    width: 60px;
+    height: 60px;
+}
+
+.footer-section h3 {
+    /* استایل برای عنوان هر بخش در فوتر */
+    color: var(--bmw-blue);
+    margin-bottom: 1.5rem;
+    font-size: 1.2rem;
+}
+
+.footer-links {
+    /* استایل برای لیست لینک‌ها در فوتر */
+    list-style: none;
+}
+
+.footer-links li {
+    /* استایل برای هر آیتم در لیست لینک‌ها */
+    margin-bottom: 0.8rem;
+}
+
+.footer-links a {
+    /* استایل برای لینک‌ها در فوتر */
+    color: var(--bmw-white);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    /* استایل برای لینک‌ها هنگام هاور */
+    color: var(--bmw-blue);
+}
+
+.contact-info {
+    /* استایل برای بخش اطلاعات تماس */
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.contact-item {
+    /* استایل برای هر آیتم اطلاعات تماس */
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.contact-item svg {
+    /* استایل برای آیکون‌ها در بخش تماس */
+    width: 20px;
+    height: 20px;
+    stroke: var(--bmw-blue);
+}
+
+.footer-bottom {
+    /* استایل برای بخش پایین فوتر */
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+    /* استایل برای نمایش فوتر در صفحه‌های کوچک‌تر */
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    /* استایل برای نمایش فوتر در صفحه‌های بسیار کوچک‌تر */
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+}

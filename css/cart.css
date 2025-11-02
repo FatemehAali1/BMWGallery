@@ -1,0 +1,194 @@
+@font-face {
+    font-family: 'IRANSans';
+    src: url('https://fonts.googleapis.com/css2?family=Iran+Sans&display=swap');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'IRANSans', sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+.header {
+    /* استایل برای هدر سایت */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #111;
+}
+
+.logo {
+    /* استایل برای لوگو */
+    width: 50px;
+    height: 50px;
+}
+
+.nav {
+    /* استایل برای نوار ناوبری */
+    display: flex;
+    gap: 2rem;
+}
+
+.nav a {
+    /* استایل برای لینک‌های ناوبری */
+    color: #fff;
+    text-decoration: none;
+}
+
+.cart-container {
+    /* استایل برای محفظه سبد خرید */
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.product-grid {
+    /* استایل برای گرید نمایش محصولات */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.product-card {
+    /* استایل برای کارت هر محصول */
+    background-color: #111;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    /* استایل برای حالت هاور کارت محصول */
+    transform: translateY(-5px);
+}
+
+.product-image {
+    /* استایل برای تصویر محصول */
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.product-info {
+    /* استایل برای اطلاعات محصول */
+    padding: 1rem;
+}
+
+.product-title {
+    /* استایل برای عنوان محصول */
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.product-price {
+    /* استایل برای قیمت محصول */
+    color: #0066b1;
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    /* استایل کلی برای دکمه‌ها */
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    width: 100%;
+    text-align: center;
+}
+
+.btn-primary {
+    /* استایل برای دکمه‌های اصلی */
+    background-color: #0066b1;
+    color: #fff;
+}
+
+.btn-secondary {
+    /* استایل برای دکمه‌های ثانویه */
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.checkout-section {
+    /* استایل برای بخش تسویه حساب */
+    margin-top: 2rem;
+    text-align: left;
+    padding: 1rem;
+    background-color: #111;
+    border-radius: 8px;
+}
+
+.cart-items {
+    /* استایل برای لیست آیتم‌های سبد خرید */
+    margin: 2rem 0;
+    background: #111;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.cart-item {
+    /* استایل برای هر آیتم در سبد خرید */
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #222;
+    gap: 1rem;
+}
+
+.cart-item img {
+    /* استایل برای تصویر هر آیتم در سبد خرید */
+    width: 100px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.cart-item-info {
+    /* استایل برای اطلاعات هر آیتم */
+    flex: 1;
+}
+
+.cart-item-price {
+    /* استایل برای قیمت هر آیتم در سبد خرید */
+    color: #0066b1;
+    font-weight: bold;
+}
+
+.quantity-controls {
+    /* استایل برای کنترل تعداد محصولات */
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.quantity-btn {
+    /* استایل برای دکمه‌های افزایش و کاهش تعداد */
+    background: #0066b1;
+    color: white;
+    border: none;
+    width: 25px;
+    height: 25px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.message {
+    /* استایل برای پیام‌ها */
+    background: #0066b1;
+    color: white;
+    padding: 1rem;
+    border-radius: 4px;
+    margin: 1rem 0;
+}

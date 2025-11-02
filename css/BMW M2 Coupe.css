@@ -1,0 +1,459 @@
+/* تعریف فونت‌های سفارشی برای BMW و IRANSans */
+@font-face {
+    font-family: 'BMWType';
+    src: url('https://cdn.bmw.com/fonts/bmwtype/BMWTypeNext-Light.woff2') format('woff2');
+    font-weight: 300;
+}
+@font-face {
+    font-family: 'BMWType';
+    src: url('https://cdn.bmw.com/fonts/bmwtype/BMWTypeNext-Bold.woff2') format('woff2');
+    font-weight: 700;
+}
+@font-face {
+    font-family: 'IRANSans';
+    src: url('https://cdn.fontcdn.ir/Font/Persian/IRANSans/IRANSansWeb_Bold.woff2') format('woff2');
+    font-weight: bold;
+}
+
+/* تعریف رنگ‌ها و متغیرهای پایه برای استفاده در سایر قسمت‌ها */
+:root {
+    --bmw-blue: #0066CC;
+    --bmw-dark: #262626;
+    --bmw-light: #F6F6F6;
+}
+
+/* حذف فاصله‌ها و تنظیم مقدار پیش‌فرض برای تمام المان‌ها */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* استایل برای بدنه صفحه (background، رنگ متن، و فونت‌های پیش‌فرض) */
+body {
+    background: #000;
+    color: #fff;
+    font-family: 'IRANSans', 'BMWType', sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+/* کلاس container برای کنترل حداکثر عرض و فاصله‌ها */
+.container {
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 0 4vw;
+}
+
+/* بخش hero با تصویر پس‌زمینه و محتوای مخصوص */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.1)), 
+                url('../images/BMW-MY25-M2-Overview-FMA-Desktop-v2.webp') no-repeat center center/cover;
+    position: relative;
+}
+
+/* استایل محتویات داخل بخش hero */
+.hero-content {
+    position: absolute;
+    top: 25%;
+    left: 8%;
+    max-width: 600px;
+}
+
+/* استایل برای عنوان‌ها در بخش hero */
+.hero h1 {
+    font-family: 'BMWType', sans-serif;
+    font-size: 6rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    letter-spacing: -2px;
+}
+
+/* استایل برای زیرعنوان در بخش hero */
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    font-weight: 300;
+}
+
+/* گروه‌بندی دکمه‌ها به صورت افقی */
+.btn-group {
+    display: flex;
+    gap: 1rem;
+}
+
+/* استایل دکمه‌ها */
+.btn {
+    padding: 1rem 2.5rem;
+    border: none;
+    border-radius: 0.25rem;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    min-width: 200px;
+}
+
+/* استایل دکمه‌های اولیه */
+.btn-primary {
+    background: var(--bmw-blue);
+    color: white;
+}
+
+/* استایل hover برای دکمه‌های اولیه */
+.btn-primary:hover {
+    background: #005ab8;
+}
+
+/* استایل دکمه‌های ثانویه */
+.btn-secondary {
+    background: white;
+    color: var(--bmw-dark);
+}
+
+/* استایل hover برای دکمه‌های ثانویه */
+.btn-secondary:hover {
+    background: #f0f0f0;
+}
+
+/* بخش highlights با پس‌زمینه و padding */
+.highlights {
+    padding: 8rem 0;
+    background: #111;
+}
+
+/* استایل برای عنوان‌های بخش‌های مختلف */
+.section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+/* استایل برای زیرعنوان‌ها در بخش‌های مختلف */
+.section-header h2 {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+/* استایل برای توضیحات در بخش‌های مختلف */
+.section-header p {
+    font-size: 1.25rem;
+    color: #999;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* گرید برای نمایش کارت‌های هایلایت‌ها */
+.highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+/* استایل برای کارت‌های هایلایت‌ها */
+.highlight-card {
+    background: #1a1a1a;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    transition: transform 0.3s ease;
+}
+
+/* افکت hover برای کارت‌های هایلایت */
+.highlight-card:hover {
+    transform: translateY(-10px);
+}
+
+/* استایل تصویر در کارت‌های هایلایت */
+.highlight-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.25rem;
+    margin-bottom: 1.5rem;
+}
+
+/* بخش عملکرد (Performance) */
+.performance {
+    padding: 8rem 0;
+    position: relative;
+}
+
+/* گرید برای نمایش آمار عملکرد */
+.performance-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3rem;
+    text-align: center;
+}
+
+/* استایل برای عنوان‌های آمار عملکرد */
+.performance-stat h3 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--bmw-blue);
+}
+
+/* استایل برای توضیحات زیر آمار عملکرد */
+.performance-stat p {
+    font-size: 1.125rem;
+    color: #999;
+}
+
+/* بخش ویژگی‌ها (Features) */
+.features {
+    padding: 8rem 0;
+}
+
+/* گرید برای نمایش ویژگی‌ها */
+.feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+/* استایل برای عنوان ویژگی‌ها */
+.feature-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+/* استایل برای توضیحات ویژگی‌ها */
+.feature-content p {
+    font-size: 1.25rem;
+    color: #999;
+    line-height: 1.8;
+}
+
+/* استایل برای تصاویر ویژگی‌ها */
+.feature-image {
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
+/* گرید مشخصات فنی */
+.specs-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+    margin-top: 4rem;
+}
+
+/* استایل برای هر آیتم مشخصات فنی */
+.spec-item {
+    text-align: right;
+}
+
+/* استایل عنوان آیتم‌های مشخصات فنی */
+.spec-item h4 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* استایل توضیحات آیتم‌های مشخصات فنی */
+.spec-item p {
+    color: #999;
+}
+
+/* استایل ریسپانسیو برای صفحات با عرض کمتر از 1200px */
+@media (max-width: 1200px) {
+    .hero h1 {
+        font-size: 4rem;
+    }
+    
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .highlights-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .performance-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+}
+
+/* استایل ریسپانسیو برای صفحات با عرض کمتر از 768px */
+@media (max-width: 768px) {
+    .hero-content {
+        right: 5%;
+        top: 10%;
+    }
+
+    .highlights-grid,
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btn-group {
+        flex-direction: column;
+    }
+
+    .performance-stat h3 {
+        font-size: 3rem;
+    }
+
+    .section-header h2 {
+        font-size: 2.5rem;
+    }
+}
+
+/* انیمیشن برای ظاهر شدن المان‌ها */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* استایل برای المان‌هایی که باید انیمیشن fadeIn را داشته باشند */
+.fade-in {
+    animation: fadeIn 1s ease forwards;
+}
+
+/* استایل برای کارت‌های هایلایت، آمار عملکرد و محتوای ویژگی‌ها که باید انیمیشن fadeIn را داشته باشند */
+.highlight-card,
+.performance-stat,
+.feature-content {
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+}
+
+/* تاخیر انیمیشن برای کارت‌های مختلف */
+.highlight-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.highlight-card:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+/* تنظیمات برای بخش خاص */
+.container1 {
+    display: flex;
+    height:700px;
+    direction: rtl;
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 0 4vw;
+}
+
+/* استایل برای محتوا در بخش خاص */
+.content {
+    width: 40%;
+    background-color: #111;
+    color: white;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height:700px;
+}
+
+/* استایل برای بخش تصویر */
+.image-section {
+    width: 60%;
+    overflow: hidden;
+}
+
+/* استایل تصویر در بخش تصویر */
+.image-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* استایل برای زیرعنوان‌ها */
+.subtitle {
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+/* استایل عنوان بخش‌های خاص */
+.title {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+/* استایل قیمت‌ها */
+.price {
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+/* گرید برای نمایش قیمت‌ها */
+.pricing-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+/* استایل برای مبلغ قیمت */
+.price-amount {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* استایل برای بخش ویژگی‌ها */
+.features {
+    margin:-60px 0;
+}
+
+/* استایل برای هر ویژگی */
+.feature {
+    display: flex;
+    align-items: center;
+    margin: 0.5rem 0;
+    color: #2196f3;
+}
+
+/* استایل قبل از ویژگی‌ها */
+.feature::before {
+    content: "";
+    display: inline-block;
+    width: 20px;
+    height: 2px;
+    background-color: #2196f3;
+    margin-left: 10px;
+}
+
+/* استایل دکمه‌ها */
+.btn {
+    width: 100%;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: opacity 0.3s;
+}
+
+/* استایل hover برای دکمه‌ها */
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* استایل دکمه‌های اولیه */
+.btn-primary {
+    background-color: #2196f3;
+    color: white;
+}
+
+/* استایل دکمه‌های ثانویه */
+.btn-secondary {
+    background-color: white;
+    color: black;
+}
+
+/* استایل جداکننده */
+.divider {
+    height: 2px;
+    background-color:#6d6b6b;
+    margin: 2rem 0;
+}

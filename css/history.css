@@ -1,0 +1,217 @@
+@font-face {
+    font-family: 'IRANSans';
+    src: url('https://cdn.jsdelivr.net/gh/rastikerdar/iran-sans-font@master/dist/IRANSansWeb.woff2') format('woff2');
+}
+
+:root {
+    /* تعریف رنگ‌های متغیر */
+    --bmw-blue: #0066B1;
+    --bmw-light-blue: #1c69d4;
+    --bmw-dark: #262626;
+    --bmw-white: #ffffff;
+}
+
+* {
+    /* استایل برای همه عناصر */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'IRANSans', sans-serif;
+}
+
+body {
+    /* استایل برای بدنه صفحه */
+    background-color: var(--bmw-white);
+    color: var(--bmw-dark);
+    line-height: 1.6;
+}
+
+.hero {
+    /* استایل برای بخش هرو (تصویر پس‌زمینه و محتوا) */
+    height: 60vh;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/videoframe_592.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--bmw-white);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    /* استایل برای محتوای داخل بخش هرو */
+    max-width: 800px;
+    padding: 2rem;
+}
+
+.hero h1 {
+    /* استایل برای عنوان داخل بخش هرو */
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    animation: fadeInUp 1s ease;
+}
+
+.hero p {
+    /* استایل برای توضیحات داخل بخش هرو */
+    font-size: 1.2rem;
+    opacity: 0.9;
+    animation: fadeInUp 1s ease 0.2s;
+    animation-fill-mode: both;
+}
+
+.container {
+    /* استایل برای محفظه اصلی صفحه */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+}
+
+.timeline {
+    /* استایل برای بخش تایملاین */
+    position: relative;
+    padding: 2rem 0;
+}
+
+.timeline::before {
+    /* ایجاد خط عمودی تایملاین */
+    content: '';
+    position: absolute;
+    right: 50%;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--bmw-blue);
+}
+
+.timeline-item {
+    /* استایل برای هر آیتم در تایملاین */
+    display: flex;
+    justify-content: flex-start;
+    padding: 2rem 0;
+    width: 50%;
+    margin-right: 50%;
+    position: relative;
+    opacity: 0;
+    transform: translateX(50px);
+    transition: all 0.5s ease;
+}
+
+.timeline-item.visible {
+    /* استایل برای آیتم‌های تایملاین که نمایش داده شده‌اند */
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.timeline-item:nth-child(even) {
+    /* استایل برای آیتم‌های تایملاین در موقعیت زوج */
+    margin-right: 0;
+    margin-left: 50%;
+    flex-direction: row-reverse;
+    transform: translateX(-50px);
+}
+
+.timeline-content {
+    /* استایل برای محتوای هر آیتم تایملاین */
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    position: relative;
+    margin: 0 2rem;
+    flex: 1;
+}
+
+.timeline-content::before {
+    /* ایجاد دایره در گوشه آیتم تایملاین */
+    content: '';
+    position: absolute;
+    right: -20px;
+    top: 20px;
+    width: 20px;
+    height: 20px;
+    background: var(--bmw-blue);
+    border-radius: 50%;
+}
+
+.timeline-item:nth-child(even) .timeline-content::before {
+    /* تنظیم موقعیت دایره در آیتم‌های زوج */
+    right: auto;
+    left: -20px;
+}
+
+.timeline-year {
+    /* استایل برای سال تایملاین */
+    font-size: 1.5rem;
+    color: var(--bmw-blue);
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.timeline-title {
+    /* استایل برای عنوان هر آیتم تایملاین */
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: var(--bmw-dark);
+}
+
+.timeline-text {
+    /* استایل برای متن توضیحات تایملاین */
+    color: #666;
+}
+
+.timeline-image {
+    /* استایل برای تصاویر تایملاین */
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin: 1rem 0;
+}
+
+@keyframes fadeInUp {
+    /* انیمیشن نمایان شدن و حرکت به بالا */
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    /* استایل برای صفحه‌های کوچکتر از 768px */
+    .timeline::before {
+        right: 20px;
+    }
+
+    .timeline-item,
+    .timeline-item:nth-child(even) {
+        width: 100%;
+        margin: 0;
+        padding-right: 50px;
+    }
+
+    .timeline-content::before {
+        right: -50px;
+    }
+
+    .timeline-item:nth-child(even) .timeline-content::before {
+        right: -50px;
+        left: auto;
+    }
+
+    .hero h1 {
+        /* تغییر اندازه فونت در هرو برای صفحه‌های کوچک */
+        font-size: 2rem;
+    }
+
+    .hero p {
+        /* تغییر اندازه فونت توضیحات در هرو برای صفحه‌های کوچک */
+        font-size: 1rem;
+    }
+}

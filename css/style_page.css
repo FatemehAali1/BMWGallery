@@ -1,0 +1,231 @@
+:root {
+    /* تعریف رنگ‌های متغیر */
+    --bmw-blue: #1c69d4;
+    --bmw-dark: #000000;
+    --bmw-light: #ffffff;
+    --primary-blue: #0066B1;
+    --primary-dark: #262626;
+    --primary-light: #ffffff;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+* {
+    /* تنظیمات کلی برای همه عناصر */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+body {
+    /* تنظیمات کلی برای بدنه صفحه */
+    direction: rtl; /* جهت متن از راست به چپ */
+    background: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* استایل برای هدر صفحه */
+.header {
+    border-bottom: 1px solid #8f8e8e; /* خط پایین هدر */
+    padding: 20px 0;
+    background-color: #c9c8c877;
+}
+
+/* استایل برای کانتینر محتوا */
+.container {
+    max-width: 1540px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* استایل برای ناوبری */
+.nav-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* استایل برای عنوان ناوبری */
+.title {
+    font-size: 18px;
+    color: #333;
+    position: absolute;
+    right: 0;
+}
+
+/* استایل برای منوی ناوبری */
+.nav-menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* استایل برای لینک‌های ناوبری */
+.nav-link1 {
+    color: #685252;
+    text-decoration: none;
+    padding: 5px 0;
+    position: relative;
+}
+
+/* استایل برای لینک فعال در منوی ناوبری */
+.nav-link1.active {
+    color: #0066cc;
+}
+
+/* استایل برای خط زیر لینک فعال */
+.nav-link1.active::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #0066cc;
+}
+
+/* استایل برای بخش‌های محتوا که به صورت پیش‌فرض مخفی هستند */
+.content-section {
+    display: none;
+    padding: 40px 0;
+}
+
+/* نمایش بخش‌های محتوا زمانی که فعال باشند */
+.content-section.active {
+    display: block;
+}
+
+/* استایل برای بخش‌های مختلف محتوا */
+#all, #sedan, #suv, #coupe, #convertible {
+    text-align: center;
+}
+
+/* استایل برای عنوان اصلی بخش */
+.main-title {
+    text-align: center;
+    font-size: 36px;
+    padding: 60px 0;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #8f8e8e;
+}
+
+/* استایل برای هدر هر بخش */
+.section-header {
+    text-align: center;
+    padding: 60px 0;
+}
+
+/* استایل برای زیرعنوان بخش */
+.section-subtitle {
+    color: #666;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* استایل برای عنوان بخش */
+.section-title {
+    font-size: 48px;
+    margin: 0 0 20px;
+    font-weight: normal;
+}
+
+/* استایل برای توضیحات بخش */
+.section-description {
+    color: #666;
+    font-size: 18px;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* استایل برای بخش محصولات */
+.product-section {
+    padding: 40px 0;
+    background-color: #fff;
+}
+
+/* استایل برای کانتینر محصولات */
+.product-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* استایل برای تصویر محصول */
+.product-image {
+    flex: 1.5;
+    position: relative;
+}
+
+/* استایل برای مدل محصول که به صورت متن در بالای تصویر قرار می‌گیرد */
+.product-model {
+    position: absolute;
+    top: -60px;
+    right: -85px;
+    font-size: 150px;
+    color: #f0f0f0;
+    font-weight: bold;
+    z-index: 1;
+}
+
+/* استایل برای تصویر محصول */
+.product-image img {
+    width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 2;
+}
+
+/* استایل برای اطلاعات محصول */
+.product-info {
+    flex: 1;
+    padding: 20px;
+    text-align: right;
+}
+
+/* استایل برای عنوان محصول */
+.product-title {
+    font-size: 32px;
+    margin: 0 0 10px;
+    color: #333;
+}
+
+/* استایل برای توضیحات محصول */
+.product-description {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* استایل برای قیمت محصول */
+.product-price {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* استایل برای دکمه خرید */
+.buy-button {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* تغییر رنگ دکمه خرید هنگام هاور */
+.buy-button:hover {
+    background-color: #0052a3;
+}
